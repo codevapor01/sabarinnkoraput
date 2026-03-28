@@ -1,3 +1,14 @@
+// Preloader
+window.addEventListener('load', () => {
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    preloader.classList.add('fade-out');
+    setTimeout(() => {
+      preloader.style.display = 'none';
+    }, 600); // Wait for transition
+  }
+});
+
 // Init Animation on Scroll
 AOS.init({
   once: true,
